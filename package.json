@@ -1,0 +1,31 @@
+{
+  "name": "trustbot-escrow-mvp",
+  "version": "1.0.0",
+  "description": "TrustBot — Autonomous Telegram Escrow & Dispute Mediation Agent (Hackathon MVP)",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/escrow.test.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "^3.0.0",
+    "@grammyjs/runner": "^2.0.3",
+    "@hono/node-server": "^1.14.0",
+    "ai": "^6.0.0",
+    "dotenv": "^16.4.7",
+    "grammy": "^1.35.0",
+    "hono": "^4.7.0",
+    "pg": "^8.14.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "@types/pg": "^8.11.11",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}

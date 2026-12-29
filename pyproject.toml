@@ -1,0 +1,10 @@
+[project]
+name = "trustbot-escrow-python"
+version = "1.0.0"
+description = "TrustBot — Autonomous Telegram Escrow & Dispute Mediation Agent (Python: python-telegram-bot + PydanticAI + FastAPI)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
